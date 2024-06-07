@@ -1,4 +1,5 @@
 package ratio
+brief = "Arbitrary-precision ratio types"
 version = 1.0.0
 
 authors = "Kiana Sheibani"
