@@ -8,4 +8,5 @@ license = "MIT"
 sourcedir = "src"
 readme = "README.md"
 
-modules = Data.Ratio
+modules = Data.Ratio,
+          Data.IntegralGCD
