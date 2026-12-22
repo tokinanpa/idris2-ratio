@@ -78,7 +78,7 @@ export %unsafe
 unsafeMkRatio : (n, d : a) -> Ratio a
 unsafeMkRatio = MkRatio
 
-infix 9 //
+export infix 9 //
 
 ||| Construct a ratio of two values.
 export
